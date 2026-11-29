@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:49:43+00:00",
+ "updated": "2026-11-29T21:52:55+00:00",
  "draws": [
   {
    "type": "hanoi",
@@ -295,6 +295,24 @@
    "variant": "normal",
    "number": "5334",
    "last2": "92",
+   "extra": {},
+   "src": "gemini"
+  },
+  {
+   "type": "hanoi",
+   "date": "2026-11-28",
+   "variant": "normal",
+   "number": "4191",
+   "last2": "33",
+   "extra": {},
+   "src": "gemini"
+  },
+  {
+   "type": "hanoi",
+   "date": "2026-11-29",
+   "variant": "normal",
+   "number": "2612",
+   "last2": "49",
    "extra": {},
    "src": "gemini"
   },
