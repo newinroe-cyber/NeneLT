@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:52:55+00:00",
+ "updated": "2026-12-01T04:50:42+00:00",
  "draws": [
   {
    "type": "hanoi",
@@ -313,6 +313,15 @@
    "variant": "normal",
    "number": "2612",
    "last2": "49",
+   "extra": {},
+   "src": "gemini"
+  },
+  {
+   "type": "hanoi",
+   "date": "2026-11-30",
+   "variant": "normal",
+   "number": "1369",
+   "last2": "01",
    "extra": {},
    "src": "gemini"
   },
@@ -636,6 +645,17 @@
    "last2": "03",
    "extra": {
     "six": "104103"
+   },
+   "src": "gemini"
+  },
+  {
+   "type": "lao",
+   "date": "2026-11-30",
+   "variant": "main",
+   "number": "0705",
+   "last2": "05",
+   "extra": {
+    "six": "750705"
    },
    "src": "gemini"
   },
